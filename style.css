@@ -1,8 +1,8 @@
 /* =========================================================
    STYLESHEET FOR BERNARD JOHN J. FUTOLAN PORTFOLIO
    Color Palette:
-   - Background: #3B82F6
-   - Secondary:  #1D4ED8
+   - Background: #000000
+   - Secondary:  #111111
    - Electric Blue: #3B82F6
    - Deep Blue:    #1D4ED8
    - White:      #FFFFFF
@@ -10,8 +10,8 @@
 ========================================================= */
 
 :root {
-  --bg-main: #3B82F6;
-  --bg-secondary: #1D4ED8;
+  --bg-main: #000000;
+  --bg-secondary: #111111;
   --color-red: #3B82F6;
   --color-dark-red: #1D4ED8;
   --color-white: #FFFFFF;
@@ -72,7 +72,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background-color: rgba(59, 130, 246, 0.95);
+  background-color: rgba(0, 0, 0, 0.95);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-subtle);
 }
