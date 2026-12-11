@@ -1,8 +1,8 @@
 /* =========================================================
    STYLESHEET FOR BERNARD JOHN J. FUTOLAN PORTFOLIO
    Color Palette:
-   - Background: #080808
-   - Secondary:  #111111
+   - Background: #3B82F6
+   - Secondary:  #1D4ED8
    - Electric Blue: #3B82F6
    - Deep Blue:    #1D4ED8
    - White:      #FFFFFF
@@ -10,8 +10,8 @@
 ========================================================= */
 
 :root {
-  --bg-main: #080808;
-  --bg-secondary: #111111;
+  --bg-main: #3B82F6;
+  --bg-secondary: #1D4ED8;
   --color-red: #3B82F6;
   --color-dark-red: #1D4ED8;
   --color-white: #FFFFFF;
@@ -72,7 +72,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 50;
-  background-color: rgba(8, 8, 8, 0.95);
+  background-color: rgba(59, 130, 246, 0.95);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -327,7 +327,7 @@ a {
     circle at 50% 38%,
     rgba(59, 130, 246, 0.25) 0%,
     rgba(29, 78, 216, 0.12) 45%,
-    rgba(8, 8, 8, 0) 72%
+    rgba(59, 130, 246, 0) 72%
   );
   pointer-events: none;
 }
@@ -362,7 +362,7 @@ a {
   padding: 36px 20px 16px;
   font-size: 0.75rem;
   color: #e5e5e5;
-  background: linear-gradient(to top, rgba(8, 8, 8, 0.9), rgba(8, 8, 8, 0));
+  background: linear-gradient(to top, rgba(59, 130, 246, 0.9), rgba(59, 130, 246, 0));
 }
 
 .portrait-caption .dot {
@@ -765,7 +765,7 @@ a {
 .achievement-card {
   padding: 30px;
   border-color: rgba(59, 130, 246, 0.35);
-  background: linear-gradient(145deg, #1b0709 0%, #111111 55%, #0d0506 100%);
+  background: linear-gradient(145deg, #1D4ED8 0%, #2563EB 55%, #1E40AF 100%);
 }
 
 .achievement-top {
